@@ -1,0 +1,53 @@
+datetime,employee_email,supervisor_email,manager_email,status,role,shift
+2024-03-01 07:02:14,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01 09:15:33,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Meeting/Coaching,Moderator,Morning
+2024-03-01 09:47:21,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01 11:30:05,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Self-Learning,Moderator,Morning
+2024-03-01 12:00:00,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,Moderator,Morning
+2024-03-01 13:01:44,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01 15:30:18,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,Moderator,Morning
+2024-03-01 07:05:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01 10:20:11,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Training,Moderator,Morning
+2024-03-01 11:05:44,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01 12:00:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,Moderator,Morning
+2024-03-01 13:00:30,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01 15:30:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,Moderator,Morning
+2024-03-01 07:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Moderating,Real-Time Data Analyst,Morning
+2024-03-01 08:30:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-01 10:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Meeting/Coaching,Real-Time Data Analyst,Morning
+2024-03-01 10:45:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-01 12:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-01 13:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-01 15:30:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Offline,Real-Time Data Analyst,Morning
+2024-03-01 15:00:00,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,WFM Lead,Afternoon
+2024-03-01 16:30:22,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Meeting/Coaching,WFM Lead,Afternoon
+2024-03-01 17:15:00,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,WFM Lead,Afternoon
+2024-03-01 23:30:00,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Offline,WFM Lead,Afternoon
+2024-03-01 15:02:10,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Afternoon
+2024-03-01 17:00:00,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,Moderator,Afternoon
+2024-03-01 18:00:00,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Afternoon
+2024-03-01 20:30:00,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Self-Learning,Moderator,Afternoon
+2024-03-01 21:00:00,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Afternoon
+2024-03-01 23:30:00,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,Moderator,Afternoon
+2024-03-01 15:05:00,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,QA,Afternoon
+2024-03-01 16:00:00,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,QA,Afternoon
+2024-03-01 18:30:00,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Meeting/Coaching,QA,Afternoon
+2024-03-01 19:15:00,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,QA,Afternoon
+2024-03-01 23:30:00,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,QA,Afternoon
+2024-03-02 07:01:55,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02 09:00:00,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Training,Moderator,Morning
+2024-03-02 10:00:00,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02 12:00:00,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,Moderator,Morning
+2024-03-02 13:00:00,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02 15:30:00,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,Moderator,Morning
+2024-03-02 07:03:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02 11:00:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Self-Learning,Moderator,Morning
+2024-03-02 12:00:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,Moderator,Morning
+2024-03-02 13:00:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02 15:30:00,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,Moderator,Morning
+2024-03-02 07:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-02 09:30:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Meeting/Coaching,Real-Time Data Analyst,Morning
+2024-03-02 10:15:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-02 12:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-02 13:00:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-02 15:30:00,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Offline,Real-Time Data Analyst,Morning

@@ -1,0 +1,25 @@
+date,employee_email,supervisor_email,manager_email,status,role,shift
+2024-03-01,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-01,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-01,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,WFM Lead,Afternoon
+2024-03-01,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Afternoon
+2024-03-01,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Non-Moderating,QA,Afternoon
+2024-03-01,sarah.smith@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,TL,Morning
+2024-03-01,michael.chen@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,Manager,Morning
+2024-03-02,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-02,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-02,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,WFM Lead,Afternoon
+2024-03-02,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Afternoon
+2024-03-02,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,QA,Afternoon
+2024-03-02,sarah.smith@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,TL,Morning
+2024-03-02,michael.chen@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,Manager,Morning
+2024-03-03,john.doe@company.com,sarah.smith@company.com,michael.chen@company.com,Offline,Moderator,Morning
+2024-03-03,jane.tan@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,Moderator,Morning
+2024-03-03,arsya.rta@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,Real-Time Data Analyst,Morning
+2024-03-03,kevin.wfm@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,WFM Lead,Afternoon
+2024-03-03,rina.mod@company.com,sarah.smith@company.com,michael.chen@company.com,Training,Moderator,Afternoon
+2024-03-03,budi.qa@company.com,sarah.smith@company.com,michael.chen@company.com,Moderating,QA,Afternoon
+2024-03-03,sarah.smith@company.com,michael.chen@company.com,diana.lee@company.com,Non-Moderating,TL,Morning
+2024-03-03,michael.chen@company.com,diana.lee@company.com,diana.lee@company.com,Non-Moderating,Manager,Morning
