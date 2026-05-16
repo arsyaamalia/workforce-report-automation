@@ -153,7 +153,7 @@ Run `manualRun()` from the editor to verify the script works before the first au
 
 ## Live Demo
 
-View the sample output Google Sheet: [Click here to view demo](https://docs.google.com/spreadsheets/d/your-sheet-id)
+View the sample output Google Sheet: [Click here to view demo](https://docs.google.com/spreadsheets/d/1cAh1Ko0NwnzyDkwXHPVsxsbAtVxVIZ8g5Tho-WTlEsI)
 
 > The demo sheet contains dummy data that mirrors the real output structure.
 
